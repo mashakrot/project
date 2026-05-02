@@ -11,6 +11,17 @@ It tracks energy production from solar panels, wind turbines and hydropower plan
 - **Analysis** - calculates mean, median, mode, range, and midrange; filters data by hour, day, week, or month; supports search and sorting
 - **Alerts** - detects low output, equipment malfunctions, and maintenance needs with severity levels
 
+## Running
+
+install sbt and then
+
+```bash
+sbt compile
+sbt run
+```
+
+Sample data is included in `src/main/resources/energy_data.csv`.
+
 ## Project structure
 
 ```
@@ -23,16 +34,6 @@ src/main/scala/reps/
 └── Main.scala    # CLI entry point
 ```
 
-## Running
-
-install sbt and then
-
-```bash
-sbt compile
-sbt run
-```
-
-Sample data is included in `src/main/resources/energy_data.csv`.
 
 ## FP concepts used
 
