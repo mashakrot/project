@@ -1,0 +1,16 @@
+timestamp,source,powerGenerated,equipmentStatus
+2026-05-02 22:30:44,solar,15.68,operational
+2026-05-02 22:30:44,wind,355.39,operational
+2026-05-02 22:30:44,hydro,881.31,operational
+2026-05-02 22:34:04,solar,15.80,operational
+2026-05-02 22:34:04,wind,382.05,operational
+2026-05-02 22:34:04,hydro,549.77,operational
+2026-05-02 22:34:04,solar,79.22,operational
+2026-05-02 22:34:04,wind,16.65,operational
+2026-05-02 22:34:04,hydro,67.41,operational
+2026-05-02 22:40:56,solar,53.09,operational
+2026-05-02 22:40:56,wind,70.70,operational
+2026-05-02 22:40:56,hydro,401.67,operational
+2026-05-02 22:40:56,solar,73.20,operational
+2026-05-02 22:40:56,wind,326.86,operational
+2026-05-02 22:40:56,hydro,309.99,operational
